@@ -1,2 +1,4 @@
 # zsh word code files
 *.zwc
+config.bat
+node_modules
